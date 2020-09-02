@@ -8,6 +8,7 @@
 > LAN -> em1
 
 **Setting interface IP address**
+
 WAN:
 1. Enter "2" in fw01 virtual machine
 2. Select the WAN interface
