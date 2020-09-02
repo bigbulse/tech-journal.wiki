@@ -4,4 +4,5 @@
 3. Verify that the MAC address listed for em0 matches the MAC for WAN and the MAC address listed for em1 matches the MAC for LAN.
 4. Proceed. If correct, should read as:
 > WAN -> em0
+
 > LAN -> em1
