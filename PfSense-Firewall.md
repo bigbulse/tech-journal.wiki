@@ -15,6 +15,7 @@ WAN:
 4. Configure IPv4. Address: 10.0.17.100 /24
 5. Gateway: 10.0.17.2. Use this as IPv4 name server.
 6. Do not use  HTTP for the GUI. 
+
 LAN:
 1. Enter "2" in fw01 virtual machine
 2. Select the LAN interface
