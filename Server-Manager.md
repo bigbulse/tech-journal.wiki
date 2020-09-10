@@ -9,6 +9,7 @@ Assign the IP Address, Netmask, Gateway, and DNS. Then make sure that the PC is 
 
 
 **Setting up ADDS Role**
+
 1. Open the server manager. (top right, labeled "manager")
 2. Select Active Directory Domain Services->Add Features.  Pick Active Directory Domain Services
 3. Choose the restart destination server option and select yes on the confirmation dialog.  
