@@ -16,9 +16,7 @@ Assign the IP Address, Netmask, Gateway, and DNS. Then make sure that the PC is 
 
 
 **Role Promotion**
-
 1. Select the link to Promote this server to a domain controller.  Make sure a hostname is set.
-
 2. Create a new forest. Name it name.local
 
 
