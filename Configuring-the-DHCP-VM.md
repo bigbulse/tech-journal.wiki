@@ -16,9 +16,7 @@
 15. Select "back"
 16. Set system hostname: `dhcp01-yourname`
 17. Select "ok" then "quit"
-
-
-Type `systemctl restart network` or `systemctl restart networking` on Ubuntu
+18. `systemctl restart network` or `systemctl restart networking` on Ubuntu
 19. Type `exit` to reload host
 
 
