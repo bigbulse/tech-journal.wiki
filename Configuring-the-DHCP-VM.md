@@ -19,3 +19,5 @@
 18. Type `systemctl restart network` or `systemctl restart networking` on Ubuntu
 19. Type `exit` to reload host
 
+h
+
