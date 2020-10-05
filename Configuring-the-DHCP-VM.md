@@ -11,6 +11,7 @@
 10. Gateway `10.0.5.2`
 11. DNS: `10.0.5.5`
 12: Domain: `yourname.local`
+
 13: Double check that "automatically connect" is checked
 14. Select "okay"
 15. Select "back"
