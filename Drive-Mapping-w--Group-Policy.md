@@ -24,6 +24,7 @@
 3. Click `OK` and `Apply`
 
 ## Enforcing the policy
-1. Run the command `gpupdate /force`
-2. Boot wks as a user in the specified OU
-3. The mapped drive should be under `This PC`, if not reboot the server
+1. Right click the policy, click `Enforce`
+2. Run the command `gpupdate /force`
+3. Boot wks as a user in the specified OU
+4. The mapped drive should be under `This PC`, if not reboot the server
