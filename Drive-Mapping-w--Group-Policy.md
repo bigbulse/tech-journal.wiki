@@ -8,9 +8,22 @@
 7. Navigate to User Configuration -> Preferences -> Windows Settings -> Drive Mappings
 8. Right click, click `New` then `Mapped Drive`
 
-### Mapping Properties
+## Mapping Properties
+### General
 * Action: Update
 * Location: the location of the drive you're mapping to
 * Label as: Name the drive will show up 
 * Drive Letter: Select the drive letter of your choice
 
+### Common
+* Check `Run in logged on users’s security context`
+* Check `Item-level targeting`
+**Targeting**
+1. Select `New Item`
+2. Select `OU` then select the OU you wish to target
+3. Click `OK` and `Apply`
+
+## Enforcing the policy
+1. Run the command `gpupdate /force`
+2. Boot wks as a user in the specified OU
+3. The mapped drive should be under `This PC`, if not reboot the server
