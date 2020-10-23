@@ -18,6 +18,7 @@
 ### Common
 * Check `Run in logged on users’s security context`
 * Check `Item-level targeting`
+
 **Targeting**
 1. Select `New Item`
 2. Select `OU` then select the OU you wish to target
