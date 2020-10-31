@@ -20,6 +20,7 @@ Next, add your DNS and gateway:
 
 Now add your lease duration. This will change depending on the context of the lease
 *Note: ScopeID is the DNS
+
 `Set-DhcpServerv4Scope -ScopeId x.x.x.x -LeaseDuration 1.00:00:00`
 
 RESET SERVER:
