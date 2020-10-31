@@ -26,5 +26,6 @@ Now add your lease duration. This will change depending on the context of the le
 `Set-DhcpServerv4Scope -ScopeId x.x.x.x -LeaseDuration 1.00:00:00`
 
 RESET SERVER:
-type `restart-service dhcpserver`
+
+ `restart-service dhcpserver`
 IF THAT DOESN'T WORK JUST REBOOT THE MACHINE
