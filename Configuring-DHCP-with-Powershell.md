@@ -28,4 +28,5 @@ Now add your lease duration. This will change depending on the context of the le
 RESET SERVER:
 
  `restart-service dhcpserver`
+
 IF THAT DOESN'T WORK JUST REBOOT THE MACHINE
