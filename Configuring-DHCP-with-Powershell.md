@@ -12,7 +12,9 @@ Do this either through right clicking on the Server in Server Manager or type `s
 
 ## Configuring DHCP with powershell
 After DHCP is installed, run the following command in powershell:
+
 `Add-DhcpServerV4Scope -Name "DHCP Scope" -StartRange x.x.x.150 -EndRange x.x.x.200 -SubnetMask 255.255.255.0`
+
 (Where X is your network address and subnet)
 
 Next, add your DNS and gateway:
