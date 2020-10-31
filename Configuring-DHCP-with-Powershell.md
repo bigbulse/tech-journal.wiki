@@ -1,6 +1,6 @@
 # Installing DHCP on the server
 You can do this one of two ways:
-1. Click on the server in Server Manager, add roles and features, add the DHCP role and features
+1. Click on the server in [Server Manager](https://github.com/bigbulse/tech-journal/wiki/Installing-DHCP-with-Server-Manager), add roles and features, add the DHCP role and features 
 
 OR
 
