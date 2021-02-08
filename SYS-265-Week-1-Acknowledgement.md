@@ -4,11 +4,13 @@
  **ALWAYS** change network to the personal LAN unless otherwise specified
 * WAN - 10.0.17.103/24
 * Default Gateway - 10.0.5.2
-* DNS - 10.0.5.2
+* DNS - 10.0.5.5
 * fw01-blaise - 10.0.5.2/24
 * ad01-blaise - 10.0.5.5/24
 * MGMt01-blaise - 10.0.5.10/24
-* wks01-blaisenotter - 10.0.5.100/24
+* web01-bliase - 10.0.5.200/24
+* mmon01-blaise - 10.0.5.11/24
+* wks01-blaisenotter - DHCP
 
 ### Enumerating A or PTR records
 
