@@ -6,3 +6,4 @@
 5. Fill in system location, contact, and read community string
 6. Double check that all Modules are checked
 7. Finally, bind to the LAN
+8. Click `Save`
