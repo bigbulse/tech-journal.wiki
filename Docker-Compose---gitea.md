@@ -61,5 +61,5 @@ Then scroll down and edit the name of the site to what ever you want. Then make 
 ## Using Gitea
 Add a user on the Gitea webpage by clicking "register" again. Then add a username and password.
 
-Next, download the [git terminal for windows  ](gitforwindows.org)
+Next, download the [git terminal for windows  ](https://gitforwindows.org)
 ![](https://raw.githubusercontent.com/bigbulse/tech-journal/master/png4.PNG)
