@@ -84,6 +84,8 @@ Now we will create and commit a file to the github
 
 `git push`
 
+This should then prompt you to log in to your gitea account
+
 ![](https://raw.githubusercontent.com/bigbulse/tech-journal/master/png5.PNG)
 
 Refresh your gitea repository and see your new file :)
