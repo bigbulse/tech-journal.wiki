@@ -1,4 +1,4 @@
-### Installing gitea
+## Installing gitea
 Start by creating a new container named "gitea"
 
 `sudo mkdir gitea`
@@ -13,6 +13,8 @@ Now create a new "docker-compose.yml" file with your favorite text editor and fi
 
 There are multiple ways to set up gitea but here we will install it using PostgreSQL
 
+## Launching gitea
+
 Assuming the yml file is written correct, we can now execute the process:
 
 `docker-compose up -d`
@@ -22,4 +24,41 @@ REMINDER - Spacing/formatting has to be perfect in order for compose to run
 You can verify that gitea is running with this command:
 
 `docker-compose ps`
+
+![](https://raw.githubusercontent.com/bigbulse/tech-journal/master/png2.PNG)
+
+
+**If you need to shutdown gitea, run this command: `docker-compose down`
+
+## Configuring gitea
+
+Now open your browser and navigate to _your_ gitea page!
+
+`http://ip_of_machine:3000/`
+
+You should also be able to use your machine's hostname :)
+
+![](https://raw.githubusercontent.com/bigbulse/tech-journal/master/png3.PNG)
+
+Now click "register" in the top right, next to log in
+
+For me, the registration credentials were preloaded. They should be the following:
+
+**Type** - PostgreSQL 
+
+**Host** - db:5432
+
+**Username** - gitea
+
+**Password** - gitea
+
+**Database Name** - gitea
+
+> You may have noticed these are the same as what we put in the yml file ealier
+
+Then scroll down and edit the name of the site to what ever you want. Then make sure to change the url from local host to the IP address of your machine. When you're ready click "install"
+
+## Using gitea
+
+
 
