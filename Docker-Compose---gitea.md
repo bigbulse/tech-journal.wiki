@@ -91,3 +91,6 @@ This should then prompt you to log in to your gitea account
 Refresh your gitea repository and see your new file :)
 
 ![](https://raw.githubusercontent.com/bigbulse/tech-journal/master/png6.PNG)
+
+# Official Documentation
+https://docs.gitea.io/en-us/install-with-docker/
