@@ -85,3 +85,7 @@ Now we will create and commit a file to the github
 `git push`
 
 ![](https://raw.githubusercontent.com/bigbulse/tech-journal/master/png5.PNG)
+
+Refresh your gitea repository and see your new file :)
+
+![](https://raw.githubusercontent.com/bigbulse/tech-journal/master/png6.PNG)
