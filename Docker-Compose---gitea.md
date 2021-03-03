@@ -59,7 +59,29 @@ For me, the registration credentials were preloaded. They should be the followin
 Then scroll down and edit the name of the site to what ever you want. Then make sure to change the url from local host to the IP address of your machine. When you're ready click "install"
 
 ## Using Gitea
-Add a user on the Gitea webpage by clicking "register" again. Then add a username and password.
+Add a user on the Gitea webpage by clicking "register" again. Then add a username and password. Then create a new repository.
 
 Next, download the [git terminal for windows  ](https://gitforwindows.org)
 ![](https://raw.githubusercontent.com/bigbulse/tech-journal/master/png4.PNG)
+
+Open the git terminal and Log into the gitea account you just registered:
+
+`git config --global user.email YOUR_EMAIL`
+
+`git config --global user.name YOUR_USERNAME`
+
+Now we will create and commit a file to the github
+
+`git clone http://your_machine_ip:3000/your_gitea_username/your_repository`
+
+`cd your_repository`
+
+`echo Hello World > example.txt`
+
+`git add example.txt`
+
+`git commit -m "Commit Example"`
+
+`git push`
+
+![](https://raw.githubusercontent.com/bigbulse/tech-journal/master/png5.PNG)
