@@ -43,7 +43,7 @@ Now add your github  account to the git configuration file
 
 Now `cd` into the repository 
 
-> You an use `ls` or `tree` (if installed) to view the file and sub-directories
+> You an use `ls` to view the file and sub-directories
 
 Now you're free to add files or make new directories at will. When you're ready to push the updated version of the repository to github, do the following:
 
